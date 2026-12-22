@@ -1,57 +1,118 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Layan Aljoudi</h1>
+<img src="assets/header.svg" width="100%" alt="Layan Aljoudi: software engineering, business analysis and AI products. A tangled line, the rough idea, straightens through requirements, build and test into a working app." />
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+I turn rough ideas into working products: I talk to users, write the requirements, then build and test the app. I graduated in Software Engineering from Umm Al-Qura University in 2026 with First-Class Honors.
 
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+Before that, I was a Business Analyst & QA co-op trainee at **Solutions by stc**. I was the sole business analyst on an internal AI chatbot that reviews and compares documents, from requirements through proof of concept and first trial.
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=laljoudi"><img src="https://www.gitskins.com/api/section/stats?username=laljoudi&theme=github-dark&mode=dark" alt="laljoudi's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=laljoudi&theme=nightowl&hide_border=true&cache_seconds=86400" alt="laljoudi's GitHub Streak" width="49%" />
-</p>
+**Open to** graduate roles in technical business analysis, AI solutions and product-focused software engineering, in Saudi Arabia or with relocation. [Message me on LinkedIn](https://www.linkedin.com/in/layan-aljoudi/)
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=laljoudi&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=laljoudi&theme=github-dark&mode=dark" alt="Layan Aljoudi's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=laljoudi&theme=github-dark&mode=dark" alt="laljoudi's Activity Graph" />
-</p>
+### What are you hiring for?
 
-## 🛠️ Languages & Tools
+Pick a role to see the work that fits it.
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+<details>
+<summary><b>Business analyst</b></summary>
+<br>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+- Sole business analyst on Solutions by stc's internal AI chatbot, from requirements to first trial.
+- Wrote and maintained the BRD with 20+ user stories and acceptance criteria, and modeled the processes in BPMN and UML.
+- Planned 8 sprints for a 4-member Scrum team and presented live demos to stakeholders and management.
+- Surveyed and interviewed blind users to shape the requirements for [Hudai](https://github.com/laljoudi/Hudai).
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+</details>
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+<details>
+<summary><b>AI solutions</b></summary>
+<br>
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+- [ReqPrint](https://github.com/laljoudi/ReqPrint): every AI answer has to match a strict JSON schema, so the output stays dependable.
+- [Hudai](https://github.com/laljoudi/Hudai): YOLOv8 runs on the phone itself, so the app works offline.
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+</details>
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<details>
+<summary><b>Software engineer</b></summary>
+<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=laljoudi&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=laljoudi&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=laljoudi&theme=github-dark&mode=dark" />
-</picture>
+- Built ReqPrint alone: React front end, FastAPI back end, Jira sign-in with OAuth 2.0, unit tests and Docker. [Try it live](https://reqprint.onrender.com).
+- Built Hudai's main camera screen in Flutter and connected the camera, the AI model and the GPS features in it.
 
-<div align="center">
-  <!---->
-</div>
+</details>
 
-<p align="center"><sub>Layan Aljoudi · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=laljoudi">GitSkins</a></sub></p>
+<details>
+<summary><b>QA and testing</b></summary>
+<br>
+
+- Owned QA for each iteration at Solutions by stc: test strategy, test cases, test data, defect logs and test reports.
+- Ran integration, performance and usability testing on Hudai.
+
+</details>
+
+## Featured projects
+
+<a href="https://github.com/laljoudi/ReqPrint"><img src="assets/reqprint.svg" width="100%" alt="ReqPrint: from project idea to Jira plan" /></a>
+
+Describe a project and answer a short AI interview. ReqPrint writes the requirements document, reviews it as a business analyst, developer and tester would, then creates the epic, stories and dated sprints in your Jira.
+
+**Solo project** · Python, FastAPI, React, Groq, Jira API, OAuth 2.0, Docker<br>
+[Try the live demo](https://reqprint.onrender.com) · [See the code](https://github.com/laljoudi/ReqPrint)
+
+<details>
+<summary><b>See how it works</b></summary>
+<br>
+
+Click a blue step to open the app or the code.
+
+```mermaid
+flowchart LR
+    A["Describe your idea"] --> B["Answer up to 8 questions"]
+    B --> C["Requirements document"]
+    C --> D["AI review: analyst, developer, tester"]
+    D --> E["Word file"]
+    D --> F["Jira epic, stories and sprints"]
+    click A "https://reqprint.onrender.com" "Open the live demo"
+    click F "https://github.com/laljoudi/ReqPrint/blob/main/jira_push.py" "See the Jira code"
+    style A fill:#0969da,color:#fff
+    style F fill:#0969da,color:#fff
+```
+
+The AI only puts the stories in order. The number of sprints is calculated from the team's weekly capacity, not guessed.
+
+</details>
+
+<br>
+
+<a href="https://github.com/laljoudi/Hudai"><img src="assets/hudai.svg" width="100%" alt="Hudai: spoken Arabic guidance for blind pilgrims at Arafat" /></a>
+
+An offline mobile app that recognizes landmarks, people and crowds through the phone camera and describes them aloud in Arabic. I built the on-device AI pipeline, the GPS arrival detection and the main camera screen, and interviewed blind users to shape the requirements. It was selected for the university's 2026 career and innovation forum.
+
+**Graduation project, team of 4, assistant team lead** · Flutter, YOLOv8, TensorFlow Lite<br>
+[Watch the demo](https://drive.google.com/file/d/1aXpJb1kghID7utGyoreYm64Tqz0K6K8w/view?usp=share_link) · [See the code](https://github.com/laljoudi/Hudai)
+
+<details>
+<summary><b>See how it works</b></summary>
+<br>
+
+1. The camera frame is checked first. If the lens is covered, the app says so.
+2. YOLOv8 looks for Jabal Arafah, other mountains, people, crowds and markers, twice per second to save battery.
+3. The most urgent message plays first, so a crowd warning comes before directions.
+4. GPS confirms when the pilgrim enters the Arafat area.
+
+</details>
+
+### More work
+
+- **[Student Health Data Pipeline](https://github.com/laljoudi/StudentHealthAndDataProcessing)**: takes 1,000 student records from SQL and document storage through PySpark streaming to a Streamlit dashboard.
+- **[Focusy](https://github.com/laljoudi/Focusy-App)**: a Flutter to-do list and focus timer, built by a team of three. I built the to-do list and login screens.
+
+## Skills
+
+<img src="assets/stack.svg" width="100%" alt="Python, JavaScript, React, FastAPI, Flutter, TensorFlow, Docker, GitHub Actions, AWS, Jira and Figma" />
+
+| Area | What I work with |
+| :-- | :-- |
+| **Business analysis** | Requirements elicitation, BRD and SRS, user stories, BPMN, UML |
+| **AI** | LLM integration (Groq, Gemini API), prompt engineering, computer vision, YOLOv8 |
+| **Development** | Python, JavaScript, Dart, SQL, FastAPI, React, Flutter, REST APIs, OAuth 2.0 |
+| **Delivery** | Docker, GitHub Actions, AWS (ECS, ECR, Polly), Render |
+| **Testing and process** | Unit, integration and user acceptance testing, Agile (Scrum) |
