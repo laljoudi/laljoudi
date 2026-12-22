@@ -64,7 +64,7 @@ Describe a project and answer a short AI interview. ReqPrint writes the requirem
 Click a blue step to open the app or the code.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Describe your idea"] --> B["Answer up to 8 questions"]
     B --> C["Requirements document"]
     C --> D["AI review: analyst, developer, tester"]
