@@ -1,4 +1,4 @@
-<p><picture><source media="(max-width: 640px)" srcset="assets/terminal-phone.svg"><img src="assets/terminal.svg" width="100%" alt="Layan Aljoudi. AI products, business analysis and QA. Software Engineering, Umm Al-Qura University, 2026. Business Analyst co-op at stc, 2025."></picture></p>
+<p><picture><source media="(max-width: 640px)" srcset="assets/terminal-phone.svg"><img src="assets/terminal.svg" width="100%" alt="Layan Aljoudi. AI-Powered Solutions , Product Development, business analysis. Software Engineering Graduate, Umm Al-Qura University, 2026."></picture></p>
 
 ## Projects
 
